@@ -3,7 +3,7 @@ window.AI_ACADEMY.pages['final'] = {
   badge: '06-07 • المشروع النهائي',
   title: 'الدليل التطبيقي الكامل لبناء وإطلاق مشروع حقيقي للـ Production',
   desc: 'شرح وافي لكل خطوة من خطوات بناء وإطلاق تطبيقك النهائي (Web App أو Micro-SaaS أو Bot/API): لماذا نلتزم بميزة واحدة وبدون Auth غير ضروري؟ كيف نرسم الـ Architecture Diagram؟ ولماذا نقسم الشغل إلى بناء ثم تدقيق ونشر ومراقبة؟',
-  meta: ['🎯 ميزة واحدة + لا Auth زائد', '📐 Mermaid / Excalidraw', '📡 معايير الإطلاق الـ 7'],
+  meta: ['ميزة واحدة + لا Auth زائد', 'Mermaid / Excalidraw', 'معايير الإطلاق الـ 7'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -60,19 +60,19 @@ window.AI_ACADEMY.pages['final'] = {
         <p><strong>لماذا نفصل مرحلة الإطلاق عن مرحلة البناء؟</strong> لما تخلص كتابة الكود، دماغك بتبقى متحمسة للنتيجة فبتعدّي على التفاصيل بسرعة. تخصيص مرحلة مستقلة للمراجعة والأمان والمراقبة بيمنع تسرب الثغرات للـ Production:</p>
         <div class="grid-2">
           <div class="mini-card">
-            <div class="mini-card-title">🔍 1. المراجعة + Security Audit</div>
+            <div class="mini-card-title">1. المراجعة + Security Audit</div>
             <p><strong>ماذا تفعل ولماذا؟</strong> مراجعة الـ <code>git diff</code> يدوياً، ثم تشغيل Security Audit Sub-agent في جلسة نظيفة لفحص Validation و Rate Limiting و Middleware و Prompt Injection وإصلاح كل الثغرات قبل الرفع العام.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">☁️ 2. النشر على الاستضافة</div>
+            <div class="mini-card-title">2. النشر على الاستضافة</div>
             <p><strong>ماذا تفعل ولماذا؟</strong> ربط مستودع GitHub بمنصة مثل <strong>Vercel</strong> أو <strong>Render</strong> أو <strong>Railway</strong>، وإدخال متغيرات البيئة (Environment Variables) في إعدادات المنصة حتى تظل الأسرار معزولة تماماً عن الكود المصدري.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">🧪 3. الاختبار اليدوي على الـ Production</div>
+            <div class="mini-card-title">3. الاختبار اليدوي على الـ Production</div>
             <p><strong>لماذا؟</strong> لأن تقرير الـ Agent أو نجاح الاختبار محلياً لا يضمن إن الرابط الحي شغال. افتح الرابط في متصفح Incognito، نفذ الميزة كاملة، وراقب DevTools Network &amp; Console.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">📡 4. المراقبة وإثبات التنبيهات</div>
+            <div class="mini-card-title">4. المراقبة وإثبات التنبيهات</div>
             <p><strong>لماذا؟</strong> تشغيل PostHog لرصد أي أخطاء عند المستخدمين، وربط UptimeRobot/Better Stack بمسار <code>/api/health</code> مع تجربة إرسال تنبيه فعلي إلى Telegram أو Discord أو الإيميل للتأكد إن نظام الإنذار شغّال.</p>
           </div>
         </div>

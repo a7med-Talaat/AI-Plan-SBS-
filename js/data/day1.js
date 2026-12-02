@@ -3,12 +3,12 @@ window.AI_ACADEMY.pages['day1'] = {
   badge: '01 • Prompt Engineering + Antigravity IDE',
   title: 'تقنيات الـ Prompt Engineering وإتقان العمل داخل Antigravity IDE',
   desc: 'شرح وافي ومفصل لكل تقنية في هندسة الأوامر (ما هي؟ كيف تعمل؟ لماذا نستخدمها؟) مع حل مثال برمجي كامل بطريقتين، ودليل شامل لكل إمكانيات ومخاطر Antigravity IDE.',
-  meta: ['🎯 ما هي + كيف تعمل + لماذا', '⚖️ مثال محلول بطريقتين', '🛠️ دليل Antigravity الكامل'],
+  meta: ['ما هي + كيف تعمل + لماذا', 'مثال محلول بطريقتين', 'دليل Antigravity الكامل'],
   render() {
     const H = window.AI_HELPERS;
     return `
       <section class="doc-section">
-        <h2>🧠 أولاً: لماذا نفشل مع الـ Prompts العامة؟ وكيف تفكر الـ LLMs؟</h2>
+        <h2>أولاً: لماذا نفشل مع الـ Prompts العامة؟ وكيف تفكر الـ LLMs؟</h2>
         <p>قبل ما تتعلم التقنيات، لازم تفهم القاعدة الأساسية: نموذج الذكاء الاصطناعي (LLM) لا يقرأ أفكارك؛ هو محرك توقّع احتمالي بيكمّل الكلام بناءً على السياق اللي كتبته له.</p>
         <ul>
           <li><strong>ماذا يحدث مع الـ Prompt العام؟</strong> لما تكتب <em>"اكتب لي دالة تحسب السلة"</em>، النموذج بيضطر يخمن 10 قرارات من عنده (لغة البرمجة، معالجة الأخطاء، شكل المخرجات، القيم السالبة، والكسور العشرية).</li>
@@ -46,14 +46,14 @@ window.AI_ACADEMY.pages['day1'] = {
       </section>
 
       <section class="doc-section">
-        <h2>⚖️ تطبيق عملي محلول: حل نفس المشكلة بطريقتين ومقارنة جودة الكود</h2>
+        <h2>تطبيق عملي محلول: حل نفس المشكلة بطريقتين ومقارنة جودة الكود</h2>
         <p>عشان تشوف تأثير التقنيات دي عملياً، خلينا نحل مشكلة برمجية حقيقية: <strong>دالة لحساب إجمالي سلة المشتريات مع كود خصم وضريبة</strong>. شوف الفرق بين Prompt عادي و Prompt هندسي يجمع <strong>Persona + Few-Shot + Step-by-step + Self-Refine</strong>:</p>
 
         <div class="tabs-container" data-tabs>
           <div class="tabs-header">
-            <button class="tab-btn active" data-tab="bad-p">❌ الطريقة 1: Prompt عادي</button>
-            <button class="tab-btn" data-tab="good-p">✅ الطريقة 2: Prompt هندسي متكامل</button>
-            <button class="tab-btn" data-tab="diff-p">🔎 لماذا الطريقة الثانية أفضل؟</button>
+            <button class="tab-btn active" data-tab="bad-p">الطريقة 1: Prompt عادي</button>
+            <button class="tab-btn" data-tab="good-p">الطريقة 2: Prompt هندسي متكامل</button>
+            <button class="tab-btn" data-tab="diff-p">لماذا الطريقة الثانية أفضل؟</button>
           </div>
 
           <div class="tab-panel active" data-panel="bad-p">
@@ -186,7 +186,7 @@ export function calculateCartTotal(
       </section>
 
       <section class="doc-section">
-        <h2>🧪 مختبر بناء الـ Prompt التفاعلي</h2>
+        <h2>مختبر بناء الـ Prompt التفاعلي</h2>
         <p>جرّب بنفسك دمج التقنيات الأربع وشوف إزاي شكل الـ Prompt بيتبني بشكل منظم جاهز للنسخ:</p>
         <div class="lab-grid">
           <div>
@@ -222,7 +222,7 @@ export function calculateCartTotal(
       </section>
 
       <section class="doc-section">
-        <h2>🚀 ثانياً: دليل Antigravity IDE الكامل (ما هو؟ كيف يعمل؟ ولماذا نستخدم كل ميزة؟)</h2>
+        <h2>ثانياً: دليل Antigravity IDE الكامل (ما هو؟ كيف يعمل؟ ولماذا نستخدم كل ميزة؟)</h2>
         <p><strong>Antigravity</strong> هو بيئة تطوير مدعومة بالوكلاء (Agentic IDE). الفرق الجوهري بينه وبين محرر عادي فيه Chat إن الـ Agent جواه مش بس بيرد بكلام، لكنه يمتلك أدوات: يقرأ المشروع، يرسم خططاً، يعدل الملفات، يشغل أوامر Terminal، ويفتح متصفحاً حقيقياً يختبر شغله. عشان تستفيد منه بأمان، لازم تفهم 4 ميزات أساسية:</p>
 
         <h3>1. خيارات صلاحيات الـ Agent (Permission Modes)</h3>

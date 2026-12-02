@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Engineering Playbook | الدليل الشامل لتطوير البرمجيات بالـ AI</title>
+  <title>AI Engineering Playbook | الدليل الهندسي لبناء البرمجيات بالـ AI</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -11,38 +11,35 @@
 </head>
 <body>
   <div class="app-shell">
-    <!-- Mobile Overlay -->
     <div id="sidebar-overlay" class="sidebar-overlay"></div>
 
-    <!-- Sidebar -->
     <aside id="sidebar" class="sidebar">
       <div class="sidebar-header">
-        <div class="brand" style="margin-bottom:0">
-          <div class="brand-logo">AI</div>
-          <div>
-            <div class="brand-title">AI Engineering Guide</div>
-            <div class="brand-sub">مرجع متكامل من الـ Prompt للـ Production</div>
-          </div>
+        <div class="brand">
+          <div class="brand-mark">/&gt;</div>
+          <div class="brand-title">AI Engineering Guide</div>
         </div>
       </div>
 
       <nav id="sidebar-nav" class="sidebar-nav" aria-label="التنقل الرئيسي"></nav>
     </aside>
 
-    <!-- Main Content -->
     <div class="main-area">
       <header class="topbar">
         <div class="topbar-right">
-          <button id="menu-btn" class="menu-btn" aria-label="فتح القائمة">☰</button>
+          <button id="menu-btn" class="menu-btn" aria-label="فتح القائمة">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
           <div id="breadcrumb" class="breadcrumb"></div>
         </div>
 
         <div class="topbar-actions">
           <button id="search-open-btn" class="search-trigger">
-            <span>🔍 ابحث في الشرح والمواضيع...</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <span>بحث...</span>
             <span class="kbd">Ctrl K</span>
           </button>
-          <button id="theme-toggle" class="icon-btn">☀️ فاتح</button>
+          <button id="theme-toggle" class="icon-btn" aria-label="تبديل المظهر"></button>
         </div>
       </header>
 
@@ -52,19 +49,17 @@
     </div>
   </div>
 
-  <!-- Search Modal -->
   <div id="search-backdrop" class="modal-backdrop">
     <div class="search-modal" role="dialog" aria-modal="true" aria-label="بحث في المرجع">
       <div class="search-input-wrap">
-        <span>🔍</span>
-        <input id="search-input" type="text" placeholder="ابحث عن موضوع: Prompt, Antigravity, PRD, AGENTS.md, Worktrees, MCP, Vault..." />
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="search-input" type="text" placeholder="ابحث عن موضوع: Prompt, Antigravity, PRD, AGENTS.md, Worktrees, MCP..." />
         <span class="kbd">ESC</span>
       </div>
       <div id="search-results" class="search-results"></div>
     </div>
   </div>
 
-  <!-- Data Modules & App -->
   <script src="js/data/curriculum.js"></script>
   <script src="js/data/day1.js"></script>
   <script src="js/data/day2.js"></script>

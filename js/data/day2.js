@@ -3,7 +3,7 @@ window.AI_ACADEMY.pages['day2'] = {
   badge: '02 • التخطيط قبل الكود',
   title: 'التخطيط قبل الكود: اختيار الـ Stack، توزيع الأدوار، وتحديد الـ MVP في PRD.md',
   desc: 'شرح متكامل لماذا نخطط قبل كتابة سطر كود واحد، كيف ولماذا نختار الـ Tech Stack، كيف نوزع أدوار الـ AI، كيف نضيّق نطاق المشروع لميزة واحدة عبر Q&A، وما فائدة CLAUDE.md و .gitignore قبل أول commit.',
-  meta: ['🧱 Tech Stack & Why', '🎭 توزيع الأدوار', '📄 PRD.md + Q&A + .gitignore'],
+  meta: ['Tech Stack & Why', 'توزيع الأدوار', 'PRD.md + Q&A + .gitignore'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -25,19 +25,19 @@ window.AI_ACADEMY.pages['day2'] = {
 
         <div class="grid-2">
           <div class="mini-card">
-            <div class="mini-card-title">🤖 1. وفرة الأمثلة في تدريب الـ AI</div>
+            <div class="mini-card-title">1. وفرة الأمثلة في تدريب الـ AI</div>
             <p><strong>لماذا تختاره؟</strong> أطر مثل <strong>Next.js + TypeScript + Tailwind CSS</strong> و <strong>Supabase / Convex</strong> مشهورة جداً وموجودة بكثافة في بيانات تدريب الموديلات، فالـ AI بيكتبها بدقة عالية وأقل هلوسة مقارنةً بمكتبات نادرة أو حديثة جداً.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">🛡️ 2. الفحص التلقائي للأخطاء (Type Safety)</div>
+            <div class="mini-card-title">2. الفحص التلقائي للأخطاء (Type Safety)</div>
             <p><strong>ماذا يفعل ولماذا تستخدمه؟</strong> استخدام <strong>TypeScript + Zod</strong> (أو Python + Pydantic) بيجبر الكود يكشف أخطاء الأسماء والأنواع لحظياً عند تشغيل <code>typecheck</code>؛ وبكده الـ Agent يكتشف غلطاته ويصلحها قبل ما توصل للمتصفح.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">⚡ 3. خدمات جاهزة بدل إدارة السيرفرات</div>
+            <div class="mini-card-title">3. خدمات جاهزة بدل إدارة السيرفرات</div>
             <p><strong>لماذا تستخدمها؟</strong> استخدام قواعد بيانات وخدمات مصادقة جاهزة (مثل Supabase أو Convex أو Clerk) بيوفر عليك أسابيع من إعداد الأمان والـ Backups والـ Auth، ويخليك تركز في قيمة التطبيق الأساسية.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">☁️ 4. النشر السريع (Zero-Ops Hosting)</div>
+            <div class="mini-card-title">4. النشر السريع (Zero-Ops Hosting)</div>
             <p><strong>لماذا تستخدمه؟</strong> منصات مثل <strong>Vercel</strong> أو <strong>Render</strong> أو <strong>Railway</strong> بتتربط بـ GitHub وتنشر التطبيق تلقائياً مع كل Push وبتوفر Preview URL لكل فرع.</p>
           </div>
         </div>
@@ -131,9 +131,9 @@ window.AI_ACADEMY.pages['day2'] = {
 - Vercel: نشر فوري وبيئة Preview.
 
 ## 4. خارج النطاق حالياً (Non-Goals / اللي مش هعمله)
-- ❌ تسجيل دخول وحسابات مستخدمين (No Auth)
-- ❌ قاعدة بيانات لحفظ العروض السابقة
-- ❌ بوابة دفع أو إرسال إيميلات أو دردشة`)}
+- تسجيل دخول وحسابات مستخدمين (No Auth)
+- قاعدة بيانات لحفظ العروض السابقة
+- بوابة دفع أو إرسال إيميلات أو دردشة`)}
             </div>
           </div>
         </div>
@@ -145,12 +145,12 @@ window.AI_ACADEMY.pages['day2'] = {
 
         <div class="grid-2">
           <div class="mini-card">
-            <div class="mini-card-title">🛡️ <code>.gitignore</code> — ما هو ولماذا قبل أول Commit؟</div>
+            <div class="mini-card-title"><code>.gitignore</code> — ما هو ولماذا قبل أول Commit؟</div>
             <p><strong>ما هو؟</strong> قائمة بالملفات والمجلدات التي يجب على Git تجاهلها وعدم تتبعها.<br/>
             <strong>لماذا قبل أول Commit؟</strong> لو عملت Commit وفيه ملف <code>.env</code> بالغلط، مفتاح الـ API بتاعك بيتخزن في تاريخ الـ Git للأبد! حتى لو مسحته في Commit تاني، أي حد يقدر يشوفه في الـ History. وجود <code>.gitignore</code> من الصفر يمنع الكارثة دي.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">📜 <code>CLAUDE.md</code> / <code>AGENTS.md</code> — ما هو ولماذا؟</div>
+            <div class="mini-card-title"><code>CLAUDE.md</code> / <code>AGENTS.md</code> — ما هو ولماذا؟</div>
             <p><strong>ما هو؟</strong> ملف قواعد المشروع الدائمة للـ AI (الـ Stack، أوامر البناء، قواعد الأمان، وأسلوب الكود).<br/>
             <strong>لماذا من البداية؟</strong> عشان من أول ملف يكتبه الـ Agent يلتزم بقواعدك (مثلاً: استخدم Zod، لا تكتب أسرار في الكود، لا تعدل ملفات خارج المهمة) بدل ما تعيد تصحيح الكود بعدين.</p>
           </div>

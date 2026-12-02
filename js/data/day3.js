@@ -3,7 +3,7 @@ window.AI_ACADEMY.pages['day3'] = {
   badge: '03 • من الفكرة للتنفيذ',
   title: 'إدارة السياق والـ Agents: AGENTS.md، tasks.md، /compact، Orchestrator، و Skills',
   desc: 'شرح وافي ومفصل لكل أداة ومنهجية في مرحلة التنفيذ: لماذا نراجع الـ PRD يدوياً؟ كيف يعمل AGENTS.md ولماذا ينجو من الـ Compaction؟ كيف نقسم tasks.md؟ متى نستخدم /compact؟ وكيف يعمل نمط Orchestrator والـ Custom Skills؟',
-  meta: ['📜 AGENTS.md & tasks.md', '🗜️ Context & /compact', '🤖 Orchestrator & Skills'],
+  meta: ['AGENTS.md & tasks.md', 'Context & /compact', 'Orchestrator & Skills'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -79,12 +79,12 @@ window.AI_ACADEMY.pages['day3'] = {
 
         <div class="grid-2">
           <div class="mini-card">
-            <div class="mini-card-title">🗜️ ما هو <code>/compact</code> ولماذا نستخدمه بين المراحل؟</div>
+            <div class="mini-card-title">ما هو <code>/compact</code> ولماذا نستخدمه بين المراحل؟</div>
             <p><strong>المشكلة (Context Rot):</strong> مع استمرار الشات، الذاكرة بتتملي برسائل أخطاء قديمة، نواتج Terminal طويلة، ومحاولات تصحيح منتهية؛ ده بيشتت انتباه الموديل ويقلل ذكاءه ويزيد التكلفة.</p>
             <p style="margin-top:8px"><strong>ماذا يفعل <code>/compact</code>؟</strong> بيلخص المحادثة السابقة في ملخص مركز يحفظ القرارات المهمة والملفات اللي اتعدلت، ويمسح الحشو الزائد. <strong>لماذا هو أفضل من البدء من الصفر بين المراحل؟</strong> لأنه بيحفظ تسلسل الفهم بين Milestone 1 و Milestone 2 مع استرجاع مساحة السياق النظيفة (أما عند الانتقال لميزة مختلفة تماماً أو قبل الفحص الأمني، ففتح Session جديدة أفضل).</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">📐 ما هو <code>Plan Mode</code> ولماذا قبل تعديل ملفات كتير؟</div>
+            <div class="mini-card-title">ما هو <code>Plan Mode</code> ولماذا قبل تعديل ملفات كتير؟</div>
             <p><strong>ما هو؟</strong> وضع بيجبر الـ Agent يقرأ المشروع ويكتب خطة مفصلة (أي ملفات ستنشأ أو تتعدل، وماذا سيتغير في كل منها) بدون ما يلمس أي ملف فعلياً.</p>
             <p style="margin-top:8px"><strong>لماذا تفعّله؟</strong> لو المهمة بتعدل 4 أو 5 ملفات، غلطة واحدة في فهم المعمارية هتخرب كل الملفات دي. مراجعة الخطة الأول تمنع الأخطاء الكارثية وتوفر وقت التصحيح والتراجع.</p>
           </div>
@@ -105,27 +105,27 @@ window.AI_ACADEMY.pages['day3'] = {
           <svg viewBox="0 0 760 215" width="100%" height="215" xmlns="http://www.w3.org/2000/svg" dir="ltr">
             <defs>
               <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8"/>
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#52525b"/>
               </marker>
             </defs>
             <g font-family="Cairo, Segoe UI, sans-serif" font-weight="700" text-anchor="middle">
-              <rect x="265" y="15" width="230" height="58" rx="10" fill="#1e1b4b" stroke="#6366f1" stroke-width="2"/>
-              <text x="380" y="40" fill="#e0e7ff" font-size="14">Orchestrator Agent</text>
-              <text x="380" y="59" fill="#a5b4fc" font-size="11">يقرأ الخطة ويوزع المهام المستقلة</text>
+              <rect x="265" y="15" width="230" height="58" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
+              <text x="380" y="40" fill="#f4f4f5" font-size="14">Orchestrator Agent</text>
+              <text x="380" y="59" fill="#a1a1aa" font-size="11">يقرأ الخطة ويوزع المهام المستقلة</text>
 
-              <line x1="315" y1="73" x2="120" y2="125" stroke="#818cf8" stroke-width="2" marker-end="url(#arr3)"/>
-              <line x1="380" y1="73" x2="380" y2="125" stroke="#818cf8" stroke-width="2" marker-end="url(#arr3)"/>
-              <line x1="445" y1="73" x2="640" y2="125" stroke="#818cf8" stroke-width="2" marker-end="url(#arr3)"/>
+              <line x1="315" y1="73" x2="120" y2="125" stroke="#52525b" stroke-width="2" marker-end="url(#arr3)"/>
+              <line x1="380" y1="73" x2="380" y2="125" stroke="#52525b" stroke-width="2" marker-end="url(#arr3)"/>
+              <line x1="445" y1="73" x2="640" y2="125" stroke="#52525b" stroke-width="2" marker-end="url(#arr3)"/>
 
-              <rect x="20" y="130" width="200" height="68" rx="10" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
+              <rect x="20" y="130" width="200" height="68" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="120" y="156" fill="#f1f5f9" font-size="13">Sub-agent 1: Researcher</text>
               <text x="120" y="177" fill="#94a3b8" font-size="11">يفحص الـ Docs دون تلويث السياق</text>
 
-              <rect x="280" y="130" width="200" height="68" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+              <rect x="280" y="130" width="200" height="68" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="380" y="156" fill="#f1f5f9" font-size="13">Sub-agent 2: Builder</text>
               <text x="380" y="177" fill="#94a3b8" font-size="11">ينفذ الكود حسب tasks.md</text>
 
-              <rect x="540" y="130" width="200" height="68" rx="10" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+              <rect x="540" y="130" width="200" height="68" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="640" y="156" fill="#f1f5f9" font-size="13">Sub-agent 3: Reviewer</text>
               <text x="640" y="177" fill="#94a3b8" font-size="11">يفحص الجودة والأمان بحياد</text>
             </g>

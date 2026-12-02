@@ -5,6 +5,9 @@
   const flatOrder = [];
   const pageSearchIndex = [];
 
+  const SUN_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+  const MOON_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+
   academy.navGroups.forEach((group) => {
     group.items.forEach((item) => {
       flatOrder.push(item.id);
@@ -61,7 +64,6 @@
   function initInteractivePageFeatures() {
     const container = document.getElementById('page-content');
 
-    // Copy buttons
     container.querySelectorAll('.copy-btn[data-copy-target]').forEach((btn) => {
       btn.addEventListener('click', async () => {
         const targetId = btn.getAttribute('data-copy-target');
@@ -79,7 +81,7 @@
           document.body.removeChild(ta);
         }
         const orig = btn.textContent;
-        btn.textContent = 'تم النسخ ✓';
+        btn.textContent = 'تم النسخ';
         btn.classList.add('copied');
         setTimeout(() => {
           btn.textContent = orig;
@@ -88,7 +90,6 @@
       });
     });
 
-    // Tabs
     container.querySelectorAll('[data-tabs]').forEach((tabsEl) => {
       const btns = tabsEl.querySelectorAll('.tab-btn');
       const panels = tabsEl.querySelectorAll('.tab-panel');
@@ -101,14 +102,12 @@
       });
     });
 
-    // Internal navigation links ([data-go])
     container.querySelectorAll('[data-go]').forEach((el) => {
       el.addEventListener('click', () => {
         navigateTo(el.getAttribute('data-go'));
       });
     });
 
-    // Day 1 Interactive Prompt Builder
     const pbPersona = document.getElementById('pb-persona');
     if (pbPersona) {
       const pbTask = document.getElementById('pb-task');
@@ -153,7 +152,7 @@
 
     const bc = document.getElementById('breadcrumb');
     if (bc) {
-      bc.innerHTML = `<span>الدليل التعليمي</span> <span>/</span> <strong>${page.title}</strong>`;
+      bc.innerHTML = `<span>الدليل</span> <span>/</span> <strong>${page.title}</strong>`;
     }
 
     const idx = flatOrder.indexOf(actualId);
@@ -162,16 +161,13 @@
     const prevPage = prevId ? academy.pages[prevId] : null;
     const nextPage = nextId ? academy.pages[nextId] : null;
 
-    const metaHtml = (page.meta || []).map((m) => `<span class="meta-pill">${m}</span>`).join('');
-
     const contentEl = document.getElementById('page-content');
     contentEl.innerHTML = `
-      <div class="hero-card">
-        <div class="hero-tag">${page.badge}</div>
-        <h1 class="hero-title">${page.title}</h1>
-        <p class="hero-desc">${page.desc}</p>
-        <div class="hero-meta">${metaHtml}</div>
-      </div>
+      <header class="page-header">
+        <span class="page-eyebrow">${page.badge}</span>
+        <h1 class="page-title">${page.title}</h1>
+        <p class="page-desc">${page.desc}</p>
+      </header>
 
       ${page.render()}
 
@@ -179,7 +175,7 @@
         ${
           prevPage
             ? `<button class="pager-btn prev" data-go="${prevPage.id}">
-                <span class="pager-dir">← الدرس السابق</span>
+                <span class="pager-dir">← السابق</span>
                 <span class="pager-title">${prevPage.title}</span>
               </button>`
             : '<div></div>'
@@ -187,7 +183,7 @@
         ${
           nextPage
             ? `<button class="pager-btn next" data-go="${nextPage.id}">
-                <span class="pager-dir">الدرس التالي →</span>
+                <span class="pager-dir">التالي →</span>
                 <span class="pager-title">${nextPage.title}</span>
               </button>`
             : '<div></div>'
@@ -212,7 +208,9 @@
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem(STORAGE_THEME, theme);
     const btn = document.getElementById('theme-toggle');
-    if (btn) btn.textContent = theme === 'dark' ? '☀️ فاتح' : '🌙 داكن';
+    if (btn) {
+      btn.innerHTML = theme === 'dark' ? `${SUN_SVG}<span>فاتح</span>` : `${MOON_SVG}<span>داكن</span>`;
+    }
   }
 
   function initSearch() {

@@ -53,10 +53,10 @@ window.AI_HELPERS = {
     `;
   },
   callout(type, title, htmlBody) {
-    const icons = { info: '📘', tip: '✅', warn: '⚠️', danger: '🚨' };
+    const icons = { info: '', tip: '', warn: '', danger: '' };
     return `
       <div class="callout callout-${type}">
-        <div class="callout-title">${icons[type] || '📌'} ${title}</div>
+        <div class="callout-title">${title}</div>
         <div>${htmlBody}</div>
       </div>
     `;
@@ -70,11 +70,11 @@ window.AI_ACADEMY.pages['overview'] = {
   badge: 'START • الدليل الشامل',
   title: 'هندسة البرمجيات بالـ AI: المنهج الكامل من الـ Prompt للـ Production',
   desc: 'مرجع تعليمي متكامل يشرح كل مفهوم وأداة وخطوة هندسية بالتفصيل والتطبيق العملي: من صياغة الـ Prompts، والتخطيط في PRD، وإدارة الـ Agents والسياق، حتى الفحص الأمني، النشر الفعلي، والأتمتة والمراقبة.',
-  meta: ['📚 شرح ذاتي متكامل', '🛡️ أمان ومراجعة الكود', '🚀 6 شروحات متقدمة'],
+  meta: ['شرح ذاتي متكامل', 'أمان ومراجعة الكود', '6 شروحات متقدمة'],
   render() {
     return `
       <section class="doc-section">
-        <h2>🧭 الفلسفة الهندسية: الفرق بين "Vibe Coding" وهندسة البرمجيات بالـ AI</h2>
+        <h2>الفلسفة الهندسية: الفرق بين "Vibe Coding" وهندسة البرمجيات بالـ AI</h2>
         <p>أكبر خطأ بيقع فيه المطورون عند استخدام أدوات الـ AI (مثل Antigravity، Cursor، Claude Code، أو OpenCode) هو فتح محادثة فارغة وكتابة طلب عام مثل: <em>"ابني لي موقع SaaS كامل"</em>. ده بيسمى <strong>Vibe Coding</strong>، ودايماً بينتهي بكود متشابك، ملفات مكسورة، ثغرات أمنية، وتدهور سريع في ذكاء الموديل مع طول المحادثة.</p>
         <p>المنهج المشروح في الموقع ده بيستبدل العشوائية بدورة حياة هندسية كاملة من 5 مراحل مترابطة:</p>
 
@@ -82,35 +82,35 @@ window.AI_ACADEMY.pages['overview'] = {
           <svg viewBox="0 0 820 130" width="100%" height="130" xmlns="http://www.w3.org/2000/svg" dir="ltr">
             <defs>
               <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8"/>
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#52525b"/>
               </marker>
             </defs>
             <g font-family="Cairo, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
-              <rect x="10" y="30" width="135" height="64" rx="10" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+              <rect x="10" y="30" width="135" height="64" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="77" y="58" fill="#f1f5f9">1. Prompting</text>
               <text x="77" y="78" fill="#94a3b8" font-size="11">Persona + CoT</text>
 
-              <line x1="145" y1="62" x2="173" y2="62" stroke="#818cf8" stroke-width="2" marker-end="url(#arrow)"/>
+              <line x1="145" y1="62" x2="173" y2="62" stroke="#52525b" stroke-width="2" marker-end="url(#arrow)"/>
 
-              <rect x="175" y="30" width="135" height="64" rx="10" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
+              <rect x="175" y="30" width="135" height="64" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="242" y="58" fill="#f1f5f9">2. PRD &amp; Scope</text>
               <text x="242" y="78" fill="#94a3b8" font-size="11">1 Core Feature</text>
 
-              <line x1="310" y1="62" x2="338" y2="62" stroke="#818cf8" stroke-width="2" marker-end="url(#arrow)"/>
+              <line x1="310" y1="62" x2="338" y2="62" stroke="#52525b" stroke-width="2" marker-end="url(#arrow)"/>
 
-              <rect x="340" y="30" width="135" height="64" rx="10" fill="#1e293b" stroke="#8b5cf6" stroke-width="2"/>
+              <rect x="340" y="30" width="135" height="64" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="407" y="58" fill="#f1f5f9">3. Orchestrate</text>
               <text x="407" y="78" fill="#94a3b8" font-size="11">AGENTS.md + tasks</text>
 
-              <line x1="475" y1="62" x2="503" y2="62" stroke="#818cf8" stroke-width="2" marker-end="url(#arrow)"/>
+              <line x1="475" y1="62" x2="503" y2="62" stroke="#52525b" stroke-width="2" marker-end="url(#arrow)"/>
 
-              <rect x="505" y="30" width="135" height="64" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+              <rect x="505" y="30" width="135" height="64" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="572" y="58" fill="#f1f5f9">4. Audit &amp; Ship</text>
               <text x="572" y="78" fill="#94a3b8" font-size="11">Diff + Security</text>
 
-              <line x1="640" y1="62" x2="668" y2="62" stroke="#818cf8" stroke-width="2" marker-end="url(#arrow)"/>
+              <line x1="640" y1="62" x2="668" y2="62" stroke="#52525b" stroke-width="2" marker-end="url(#arrow)"/>
 
-              <rect x="670" y="30" width="140" height="64" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+              <rect x="670" y="30" width="140" height="64" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="740" y="58" fill="#f1f5f9">5. Monitor</text>
               <text x="740" y="78" fill="#94a3b8" font-size="11">Worktrees + Alerts</text>
             </g>
@@ -120,30 +120,30 @@ window.AI_ACADEMY.pages['overview'] = {
       </section>
 
       <section class="doc-section">
-        <h2>📌 القواعد الـ 4 الثابتة (الدستور الهندسي للموقع)</h2>
+        <h2>القواعد الـ 4 الثابتة (الدستور الهندسي للموقع)</h2>
         <p>قبل ما تبدأ أي جزء من المنهج، هذه القواعد الأربعة هي خط الدفاع الأول ضد أخطاء الـ AI المتكررة:</p>
         <div class="grid-2">
           <div class="mini-card">
-            <div class="mini-card-title">1️⃣ ممنوع "Accept All" بدون مراجعة</div>
+            <div class="mini-card-title">. ممنوع "Accept All" بدون مراجعة</div>
             <p>الـ AI مساعد تنفيذ، وأنت المهندس المسؤول عن الكود. افتح <code>git diff</code> بعد كل مرحلة وراجع كل سطر اتغير، وتأكد إن مفيش ملف اتعدل خارج نطاق المهمة، وبعدين اعمل <code>git commit</code> نظيف بعد كل Milestone شغّال عشان تقدر ترجع في أي لحظة.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">2️⃣ نظافة الـ Context</div>
+            <div class="mini-card-title">. نظافة الـ Context</div>
             <p>كل ما المحادثة تطول، قدرة الموديل على الانتباه للتفاصيل بتضعف (Context Rot). استخدم <code>/compact</code> بين المراحل أو افتح Session جديدة عند الانتقال لميزة جديدة أو للمراجعة، وخلي ملف <code>AGENTS.md</code> قصير ودقيق (تحت 100 سطر).</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">3️⃣ حماية الأسرار (Secrets)</div>
+            <div class="mini-card-title">. حماية الأسرار (Secrets)</div>
             <p>لا تكتب أي API Key أو Token أو Password داخل الكود أبداً، ولا ترفع ملف <code>.env</code> على GitHub. اعتمد على <code>.gitignore</code> من قبل أول Commit، وضع الأسرار فقط في Environment Variables على منصة الاستضافة.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">4️⃣ ما تصدّقش تقرير الـ Agent</div>
+            <div class="mini-card-title">. ما تصدّقش تقرير الـ Agent</div>
             <p>الـ Agent قد يكتب لك بثقة تامة: <em>"كل الاختبارات نجحت والميزة تعمل 100%"</em> بينما زر أساسي في الواجهة لا يعمل أو الـ API بيرجع خطأ صامت. اختبر الميزة بنفسك يدوياً في المتصفح وعلى رابط الـ Production الفعلي.</p>
           </div>
         </div>
       </section>
 
       <section class="doc-section">
-        <h2>📖 فهرس الشروحات الكاملة (اختر أي قسم للبدء)</h2>
+        <h2>فهرس الشروحات الكاملة (اختر أي قسم للبدء)</h2>
         <div class="grid-2">
           <div class="mini-card clickable" data-go="day1">
             <div class="mini-card-title">01. Prompt Engineering + Antigravity IDE</div>
@@ -173,30 +173,30 @@ window.AI_ACADEMY.pages['overview'] = {
       </section>
 
       <section class="doc-section">
-        <h2>🚀 مسارات التوسع المتقدمة (Deep-Dive Tutorials)</h2>
+        <h2>مسارات التوسع المتقدمة (Deep-Dive Tutorials)</h2>
         <div class="grid-3">
           <div class="mini-card clickable" data-go="deep-mcp">
-            <div class="mini-card-title">🔌 MCP &amp; DevTools MCP</div>
+            <div class="mini-card-title">MCP &amp; DevTools MCP</div>
             <p>بروتوكول ربط الـ AI بالأدوات والاختبار البصري في Chrome وفحص الـ Console والـ Network.</p>
           </div>
           <div class="mini-card clickable" data-go="deep-worktrees">
-            <div class="mini-card-title">🌳 Git Worktrees &amp; claude -w</div>
+            <div class="mini-card-title">Git Worktrees &amp; claude -w</div>
             <p>تشغيل عدة Agents في نفس الوقت على Branches منفصلة داخل نفس الـ Repo بدون تضارب.</p>
           </div>
           <div class="mini-card clickable" data-go="deep-sdk">
-            <div class="mini-card-title">🤖 Claude Agent SDK</div>
+            <div class="mini-card-title">Claude Agent SDK</div>
             <p>أتمتة دورة Plan → Execute → Review → PR برمجياً بنمط Orchestrator.</p>
           </div>
           <div class="mini-card clickable" data-go="deep-convex">
-            <div class="mini-card-title">⚡ Convex Backend</div>
+            <div class="mini-card-title">Convex Backend</div>
             <p>دمج قاعدة البيانات والـ Real-time والـ Server Functions بـ TypeScript كامل.</p>
           </div>
           <div class="mini-card clickable" data-go="deep-byok">
-            <div class="mini-card-title">🔐 BYOK &amp; Supabase Vault</div>
+            <div class="mini-card-title">BYOK &amp; Supabase Vault</div>
             <p>تشفير مفاتيح الـ API الخاصة بالمستخدمين في قاعدة البيانات وحمايتها تماماً من التسريب.</p>
           </div>
           <div class="mini-card clickable" data-go="deep-sdd">
-            <div class="mini-card-title">📐 SDD &amp; Spec Kit</div>
+            <div class="mini-card-title">SDD &amp; Spec Kit</div>
             <p>تفكيك منهجية Spec-Driven Development والمقارنة الموضوعية بينها وبين التخطيط الخفيف.</p>
           </div>
         </div>
@@ -210,7 +210,7 @@ window.AI_ACADEMY.pages['templates'] = {
   badge: 'HUB • مكتبة القوالب',
   title: 'مكتبة القوالب والـ Prompts الجاهزة للاستخدام الفوري',
   desc: 'كل الملفات التأسيسية والـ Prompts المشروحة في الدليل مجمّعة هنا في مكان واحد: PRD.md، AGENTS.md، tasks.md، .gitignore، وبرومبتات الـ Q&A والفحص الأمني.',
-  meta: ['📋 نسخ بضغطة واحدة', '⚡ جاهزة لأي مشروع'],
+  meta: ['نسخ بضغطة واحدة', 'جاهزة لأي مشروع'],
   render() {
     return `
       <section class="doc-section">
@@ -235,10 +235,10 @@ window.AI_ACADEMY.pages['templates'] = {
 - Monitoring: PostHog + UptimeRobot
 
 ## 4. خارج النطاق حالياً (Non-Goals / اللي مش هعمله في الـ MVP)
-- ❌ نظام صلاحيات معقد أو لوحة تحكم Admin
-- ❌ تطبيق موبايل أو إشعارات Push
-- ❌ تعدد اللغات (نبدأ بلغة واحدة فقط)
-- ❌ بوابة دفع (إلا بعد التأكد من القيمة الأساسية)
+- نظام صلاحيات معقد أو لوحة تحكم Admin
+- تطبيق موبايل أو إشعارات Push
+- تعدد اللغات (نبدأ بلغة واحدة فقط)
+- بوابة دفع (إلا بعد التأكد من القيمة الأساسية)
 
 ## 5. معيار النجاح (Success Criteria)
 - المستخدم يقدر يكمل الـ Flow الأساسي من البداية للنهاية بدون أخطاء على رابط Production حقيقي.`)}

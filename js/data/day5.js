@@ -3,7 +3,7 @@ window.AI_ACADEMY.pages['day5'] = {
   badge: '05 • الأتمتة والـ Worktrees والمراقبة',
   title: 'حماية الـ Production، الـ Agent Pipelines، Git Worktrees، والمراقبة',
   desc: 'شرح متكامل وعملي لكل آليات تسريع وتأمين الشغل: حماية الـ main ببيئة Sandbox، الـ Pipeline بـ Claude Agent SDK، التشغيل المتوازي عبر Git Worktrees، المراقبة والتنبيهات عبر /health و PostHog و UptimeRobot، ونقد Spec-Driven Development.',
-  meta: ['🔒 Sandbox & Branch Protection', '🌳 Git Worktrees', '📡 /health + PostHog + Alerts'],
+  meta: ['Sandbox & Branch Protection', 'Git Worktrees', '/health + PostHog + Alerts'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -13,17 +13,17 @@ window.AI_ACADEMY.pages['day5'] = {
 
         <div class="grid-3">
           <div class="mini-card">
-            <div class="mini-card-title">🔒 حماية الـ Branch الرئيسي (<code>main</code>)</div>
+            <div class="mini-card-title">حماية الـ Branch الرئيسي (<code>main</code>)</div>
             <p><strong>ما هي؟</strong> إعداد في GitHub يمنع أي تعديل مباشر (Direct Push) على فرع <code>main</code>.<br/>
             <strong>لماذا نفعلها؟</strong> عشان الـ Agent عمره ما يرفع كود مكسور على الإنتاج مباشرة؛ كل تعديل لازم يتعمل في Branch فرعي ويفتح Pull Request يتراجع الأول.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">🧪 بيئة الـ Sandbox / Preview</div>
+            <div class="mini-card-title">بيئة الـ Sandbox / Preview</div>
             <p><strong>ما هي؟</strong> نسخة تجريبية معزولة بتتبني تلقائياً لكل Pull Request (مثل Vercel Preview) مع قاعدة بيانات Staging منفصلة.<br/>
             <strong>لماذا نستخدمها؟</strong> بتخليك تجرب الميزة الجديدة في بيئة شبه مطابقة للـ Production من غير أي خطر على بيانات العملاء الحقيقيين.</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">📜 قواعد صارمة في <code>AGENTS.md</code></div>
+            <div class="mini-card-title">قواعد صارمة في <code>AGENTS.md</code></div>
             <p><strong>ماذا تفعل؟</strong> بتوجّه الـ Agent دايماً يشتغل داخل فرع جديد، يشغل الفحوصات قبل الرفع، وما يعدّلش ملفات الـ Production الحساسة بدون إذن.</p>
           </div>
         </div>
@@ -44,29 +44,29 @@ window.AI_ACADEMY.pages['day5'] = {
           <svg viewBox="0 0 760 110" width="100%" height="110" xmlns="http://www.w3.org/2000/svg" dir="ltr">
             <defs>
               <marker id="arr5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b82f6"/>
               </marker>
             </defs>
             <g font-family="Cairo, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
-              <rect x="15" y="22" width="155" height="62" rx="10" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+              <rect x="15" y="22" width="155" height="62" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="92" y="49" fill="#f1f5f9">1. Plan</text>
               <text x="92" y="69" fill="#94a3b8" font-size="11">قراءة فقط + تصميم خطة</text>
 
-              <line x1="170" y1="53" x2="203" y2="53" stroke="#10b981" stroke-width="2" marker-end="url(#arr5)"/>
+              <line x1="170" y1="53" x2="203" y2="53" stroke="#3b82f6" stroke-width="2" marker-end="url(#arr5)"/>
 
-              <rect x="205" y="22" width="155" height="62" rx="10" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
+              <rect x="205" y="22" width="155" height="62" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="282" y="49" fill="#f1f5f9">2. Execute</text>
               <text x="282" y="69" fill="#94a3b8" font-size="11">كتابة الكود + Tests</text>
 
-              <line x1="360" y1="53" x2="393" y2="53" stroke="#10b981" stroke-width="2" marker-end="url(#arr5)"/>
+              <line x1="360" y1="53" x2="393" y2="53" stroke="#3b82f6" stroke-width="2" marker-end="url(#arr5)"/>
 
-              <rect x="395" y="22" width="155" height="62" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+              <rect x="395" y="22" width="155" height="62" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="472" y="49" fill="#f1f5f9">3. Review</text>
               <text x="472" y="69" fill="#94a3b8" font-size="11">فحص Diff + أمان</text>
 
-              <line x1="550" y1="53" x2="583" y2="53" stroke="#10b981" stroke-width="2" marker-end="url(#arr5)"/>
+              <line x1="550" y1="53" x2="583" y2="53" stroke="#3b82f6" stroke-width="2" marker-end="url(#arr5)"/>
 
-              <rect x="585" y="22" width="160" height="62" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+              <rect x="585" y="22" width="160" height="62" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="665" y="49" fill="#f1f5f9">4. Open PR</text>
               <text x="665" y="69" fill="#94a3b8" font-size="11">مراجعة واعتماد بشري</text>
             </g>

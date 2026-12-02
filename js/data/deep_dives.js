@@ -7,7 +7,7 @@ window.AI_ACADEMY.pages['deep-mcp'] = {
   badge: 'توسع 1 • MCP & DevTools MCP',
   title: 'Model Context Protocol (MCP) و Chrome DevTools MCP للاختبار البصري',
   desc: 'شرح وافي للبروتوكول القياسي الذي يربط الـ AI بالأدوات الخارجية: ما هو MCP؟ كيف يعمل؟ ولماذا يغيّر قواعد اللعبة عند دمجه مع Chrome DevTools MCP لاختبار الواجهة والـ Console والـ Network تلقائياً؟',
-  meta: ['🔌 ما هو MCP ولماذا نستخدمه؟', '🌐 Chrome DevTools MCP', '🧪 الاختبار البصري الكامل'],
+  meta: ['ما هو MCP ولماذا نستخدمه؟', 'Chrome DevTools MCP', 'الاختبار البصري الكامل'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -20,30 +20,30 @@ window.AI_ACADEMY.pages['deep-mcp'] = {
           <svg viewBox="0 0 760 150" width="100%" height="150" xmlns="http://www.w3.org/2000/svg" dir="ltr">
             <defs>
               <marker id="amcp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#06b6d4"/>
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#3f3f46"/>
               </marker>
             </defs>
             <g font-family="Cairo, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
-              <rect x="20" y="38" width="190" height="72" rx="10" fill="#1e1b4b" stroke="#6366f1" stroke-width="2"/>
+              <rect x="20" y="38" width="190" height="72" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="115" y="68" fill="#f1f5f9">AI IDE / Host</text>
-              <text x="115" y="89" fill="#a5b4fc" font-size="11">Antigravity / Claude Code</text>
+              <text x="115" y="89" fill="#a1a1aa" font-size="11">Antigravity / Claude Code</text>
 
-              <line x1="210" y1="74" x2="275" y2="74" stroke="#06b6d4" stroke-width="2" marker-end="url(#amcp)"/>
-              <text x="242" y="62" fill="#67e8f9" font-size="11">JSON-RPC</text>
+              <line x1="210" y1="74" x2="275" y2="74" stroke="#3f3f46" stroke-width="2" marker-end="url(#amcp)"/>
+              <text x="242" y="62" fill="#a1a1aa" font-size="11">JSON-RPC</text>
 
-              <rect x="280" y="38" width="200" height="72" rx="10" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
+              <rect x="280" y="38" width="200" height="72" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="380" y="68" fill="#f1f5f9">MCP Server</text>
               <text x="380" y="89" fill="#94a3b8" font-size="11">Tools + Resources + Prompts</text>
 
-              <line x1="480" y1="74" x2="545" y2="74" stroke="#06b6d4" stroke-width="2" marker-end="url(#amcp)"/>
+              <line x1="480" y1="74" x2="545" y2="74" stroke="#3f3f46" stroke-width="2" marker-end="url(#amcp)"/>
 
-              <rect x="550" y="20" width="185" height="32" rx="7" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+              <rect x="550" y="20" width="185" height="32" rx="7" fill="#18181b" stroke="#3b82f6" stroke-width="1.5"/>
               <text x="642" y="41" fill="#e2e8f0" font-size="12">Chrome DevTools / Browser</text>
 
-              <rect x="550" y="60" width="185" height="32" rx="7" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+              <rect x="550" y="60" width="185" height="32" rx="7" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
               <text x="642" y="81" fill="#e2e8f0" font-size="12">PostgreSQL / Supabase</text>
 
-              <rect x="550" y="100" width="185" height="32" rx="7" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+              <rect x="550" y="100" width="185" height="32" rx="7" fill="#18181b" stroke="#3f3f46" stroke-width="1.5"/>
               <text x="642" y="121" fill="#e2e8f0" font-size="12">GitHub / Linear / Docs</text>
             </g>
           </svg>
@@ -52,15 +52,15 @@ window.AI_ACADEMY.pages['deep-mcp'] = {
         <h3>مكونات أي MCP Server (ماذا يقدم للـ AI؟)</h3>
         <div class="grid-3">
           <div class="mini-card">
-            <div class="mini-card-title">🛠️ Tools (الأفعال)</div>
+            <div class="mini-card-title">Tools (الأفعال)</div>
             <p>دوال ينفذها الـ AI عند الحاجة (مثل: اضغط زرار، التقط Screenshot، أو نفذ استعلام قراءة).</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">📄 Resources (البيانات)</div>
+            <div class="mini-card-title">Resources (البيانات)</div>
             <p>بيانات سياقية يقرأها الـ AI (مثل: محتوى Console Logs، تفاصيل Network Requests، أو هيكل الجداول).</p>
           </div>
           <div class="mini-card">
-            <div class="mini-card-title">💬 Prompts (القوالب)</div>
+            <div class="mini-card-title">Prompts (القوالب)</div>
             <p>تعليمات جاهزة ومختبرة يوفرها السيرفر لتسريع مهام التشخيص والاختبار.</p>
           </div>
         </div>
@@ -100,7 +100,7 @@ window.AI_ACADEMY.pages['deep-worktrees'] = {
   badge: 'توسع 2 • Git Worktrees & claude -w',
   title: 'التطوير المتوازي بدون تضارب: Git Worktrees و claude -w',
   desc: 'شرح وافي لما هي Git Worktrees، كيف تعمل داخلياً، لماذا نستخدمها عند تشغيل أكثر من AI Agent بالتوازي، وكيف يختصر أمر claude -w كل هذه الخطوات في أمر واحد.',
-  meta: ['🌳 ما هي Worktrees؟', '⚡ كيف يعمل claude -w؟', '🔀 تشغيل Agents بالتوازي'],
+  meta: ['ما هي Worktrees؟', 'كيف يعمل claude -w؟', 'تشغيل Agents بالتوازي'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -114,27 +114,27 @@ window.AI_ACADEMY.pages['deep-worktrees'] = {
           <svg viewBox="0 0 760 190" width="100%" height="190" xmlns="http://www.w3.org/2000/svg" dir="ltr">
             <defs>
               <marker id="awt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b82f6"/>
               </marker>
             </defs>
             <g font-family="Cairo, Segoe UI, sans-serif" font-weight="700" text-anchor="middle">
-              <rect x="260" y="15" width="240" height="52" rx="10" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+              <rect x="260" y="15" width="240" height="52" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="380" y="38" fill="#f1f5f9" font-size="13">Shared .git Repository</text>
               <text x="380" y="56" fill="#94a3b8" font-size="11">تاريخ واحد مشترك</text>
 
-              <line x1="310" y1="67" x2="120" y2="112" stroke="#10b981" stroke-width="2" marker-end="url(#awt)"/>
-              <line x1="380" y1="67" x2="380" y2="112" stroke="#10b981" stroke-width="2" marker-end="url(#awt)"/>
-              <line x1="450" y1="67" x2="640" y2="112" stroke="#10b981" stroke-width="2" marker-end="url(#awt)"/>
+              <line x1="310" y1="67" x2="120" y2="112" stroke="#3b82f6" stroke-width="2" marker-end="url(#awt)"/>
+              <line x1="380" y1="67" x2="380" y2="112" stroke="#3b82f6" stroke-width="2" marker-end="url(#awt)"/>
+              <line x1="450" y1="67" x2="640" y2="112" stroke="#3b82f6" stroke-width="2" marker-end="url(#awt)"/>
 
-              <rect x="20" y="116" width="200" height="58" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+              <rect x="20" y="116" width="200" height="58" rx="8" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="120" y="140" fill="#f1f5f9" font-size="12">~/project (main)</text>
               <text x="120" y="160" fill="#94a3b8" font-size="11">النسخة الرئيسية المستقرة</text>
 
-              <rect x="280" y="116" width="200" height="58" rx="8" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
+              <rect x="280" y="116" width="200" height="58" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="380" y="140" fill="#f1f5f9" font-size="12">worktree-1 (feat/ui)</text>
               <text x="380" y="160" fill="#94a3b8" font-size="11">Agent 1 شغال هنا معزول</text>
 
-              <rect x="540" y="116" width="200" height="58" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+              <rect x="540" y="116" width="200" height="58" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="640" y="140" fill="#f1f5f9" font-size="12">worktree-2 (fix/auth)</text>
               <text x="640" y="160" fill="#94a3b8" font-size="11">Agent 2 شغال هنا بالتوازي</text>
             </g>
@@ -179,7 +179,7 @@ window.AI_ACADEMY.pages['deep-sdk'] = {
   badge: 'توسع 3 • Claude Agent SDK & Orchestrator',
   title: 'Claude Agent SDK ونمط الـ Orchestrator / Sub-agent برمجياً',
   desc: 'ما هو Agent SDK؟ ما الفرق بينه وبين الشات العادي؟ ولماذا نستخدمه مع نمط Orchestrator لبناء Pipelines أوتوماتيكية آمنة (Plan → Execute → Review → PR)؟',
-  meta: ['🤖 ما هو Agent SDK؟', '🧩 نمط Orchestrator', '🛡️ Least Privilege'],
+  meta: ['ما هو Agent SDK؟', 'نمط Orchestrator', 'Least Privilege'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -239,7 +239,7 @@ window.AI_ACADEMY.pages['deep-convex'] = {
   badge: 'توسع 4 • Convex Real-time Backend',
   title: 'Convex: إدارة الـ State والـ Real-time داخل قاعدة البيانات',
   desc: 'ما هي Convex؟ كيف تدمج قاعدة البيانات والـ API والـ Real-time في طبقة واحدة؟ ولماذا يعتبرها المطورون مثالية للبرمجة مع الـ AI؟',
-  meta: ['⚡ ما هي Convex؟', '🔄 Real-time التلقائي', '📦 Queries & Mutations'],
+  meta: ['ما هي Convex؟', 'Real-time التلقائي', 'Queries & Mutations'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -343,7 +343,7 @@ window.AI_ACADEMY.pages['deep-byok'] = {
   badge: 'توسع 5 • BYOK & Supabase Vault',
   title: 'BYOK (Bring Your Own Key) وحفظ مفاتيح المستخدمين في Supabase Vault',
   desc: 'ما هو نمط BYOK؟ ما هي مخاطر حفظ مفاتيح API الخاصة بالمستخدمين؟ وكيف يعمل Supabase Vault لتشفير المفاتيح في قاعدة البيانات وحمايتها تماماً من التسريب؟',
-  meta: ['🔑 ما هو BYOK؟', '🔐 كيف يعمل Supabase Vault؟', '🛡️ حماية قصوى للمفاتيح'],
+  meta: ['ما هو BYOK؟', 'كيف يعمل Supabase Vault؟', 'حماية قصوى للمفاتيح'],
   render() {
     const H = window.AI_HELPERS;
     return `
@@ -357,29 +357,29 @@ window.AI_ACADEMY.pages['deep-byok'] = {
           <svg viewBox="0 0 760 130" width="100%" height="130" xmlns="http://www.w3.org/2000/svg" dir="ltr">
             <defs>
               <marker id="abyok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#3f3f46"/>
               </marker>
             </defs>
             <g font-family="Cairo, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
-              <rect x="15" y="30" width="155" height="64" rx="10" fill="#1e293b" stroke="#6366f1" stroke-width="2"/>
+              <rect x="15" y="30" width="155" height="64" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="92" y="57" fill="#f1f5f9">Browser (Input)</text>
               <text x="92" y="76" fill="#94a3b8" font-size="11">يرسل المفتاح مرة واحدة فقط</text>
 
-              <line x1="170" y1="62" x2="205" y2="62" stroke="#f59e0b" stroke-width="2" marker-end="url(#abyok)"/>
+              <line x1="170" y1="62" x2="205" y2="62" stroke="#3f3f46" stroke-width="2" marker-end="url(#abyok)"/>
 
-              <rect x="210" y="30" width="165" height="64" rx="10" fill="#1e293b" stroke="#06b6d4" stroke-width="2"/>
+              <rect x="210" y="30" width="165" height="64" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="292" y="57" fill="#f1f5f9">Server / Edge Fn</text>
               <text x="292" y="76" fill="#94a3b8" font-size="11">يستعمل Service Role</text>
 
-              <line x1="375" y1="62" x2="410" y2="62" stroke="#f59e0b" stroke-width="2" marker-end="url(#abyok)"/>
+              <line x1="375" y1="62" x2="410" y2="62" stroke="#3f3f46" stroke-width="2" marker-end="url(#abyok)"/>
 
-              <rect x="415" y="30" width="165" height="64" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+              <rect x="415" y="30" width="165" height="64" rx="10" fill="#18181b" stroke="#3b82f6" stroke-width="2"/>
               <text x="497" y="57" fill="#f1f5f9">Supabase Vault</text>
               <text x="497" y="76" fill="#94a3b8" font-size="11">تشفير AEAD على الديسك</text>
 
-              <line x1="580" y1="62" x2="615" y2="62" stroke="#f59e0b" stroke-width="2" marker-end="url(#abyok)"/>
+              <line x1="580" y1="62" x2="615" y2="62" stroke="#3f3f46" stroke-width="2" marker-end="url(#abyok)"/>
 
-              <rect x="620" y="30" width="125" height="64" rx="10" fill="#1e293b" stroke="#f43f5e" stroke-width="2"/>
+              <rect x="620" y="30" width="125" height="64" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="2"/>
               <text x="682" y="57" fill="#f1f5f9">user_keys</text>
               <text x="682" y="76" fill="#94a3b8" font-size="11">يحفظ secret_id + hint</text>
             </g>
@@ -457,7 +457,7 @@ window.AI_ACADEMY.pages['deep-sdd'] = {
   badge: 'توسع 6 • Spec-Driven Development & Spec Kit',
   title: 'Spec-Driven Development (SDD) و Spec Kit: الشرح والتقييم العملي',
   desc: 'ما هي منهجية Spec-Driven Development؟ كيف تعمل أداة Spec Kit؟ ولماذا تناسب الأنظمة الضخمة بينما يكفيك التخطيط الخفيف (Plan + Implement) في أغلب المشاريع؟',
-  meta: ['📐 ما هي SDD؟', '🧰 مراحل Spec Kit', '⚖️ متى تستخدمها ومتى تتجنبها؟'],
+  meta: ['ما هي SDD؟', 'مراحل Spec Kit', 'متى تستخدمها ومتى تتجنبها؟'],
   render() {
     const H = window.AI_HELPERS;
     return `
